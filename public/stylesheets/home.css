@@ -1,15 +1,24 @@
-body{
-    height: 100vh;
+.top-banner{
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
         url(https://images5.alphacoders.com/114/thumb-1920-1140888.jpg);
-    background-size: cover;
-    background-position: center;
-    text-shadow: 0 0.05rem 0.1rem rgba(0, 0, 0, 0.5);
-    box-shadow: inset 0 0 5rem rgba(0, 0, 0, 0.5);
+    height: 40vh;
+}
+.logo{
+    color: white;
+}
+.top-nav{
+    padding: 2rem 3rem 2rem;
+}
+.hero-content{
+    padding-top: 60px;
 }
 
-.cover-container{
-    max-width: 60vw;
+h2{
+    font-weight: 700;
+}
+.section-block{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
 }
 
 .nav-link{
@@ -17,6 +26,7 @@ body{
     font-weight: 700;
     color: rgba(255, 255, 255, .5);
     margin-left: 1rem;
+    padding-top: 0.5rem;
     border-bottom: 0.25rem solid transparent;
 }
 
@@ -28,6 +38,44 @@ body{
 .nav-link.active{
     color: white;
     border-bottom-color: white;
+}
+
+.nav-link-login{
+    padding: 0.4rem 0.75rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-left: 1rem;
+    border-bottom: 0.25rem solid transparent;
+    border: 2px solid white;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.nav-link-register{
+    padding: 0.4rem 0.75rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-left: 1rem;
+    border-bottom: 0.25rem solid transparent;
+    border: 2px solid red;
+    background: red;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.nav-link-logout{
+    padding: 0.5rem 0.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-left: 1rem;
+    border-bottom: 0.25rem solid transparent;
+    /* border: 2px solid red; */
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.nav-link-button span{
+
 }
 
 .btn-secondary, .btn-secondary:hover{
